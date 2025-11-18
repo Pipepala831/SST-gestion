@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cobertura Antenas 5G</string>
+    <string name="reset_button">Reiniciar</string>
+    <string name="antenna_marker_title">Antena %1$d</string>
+    <string name="zoom_in">Acercar</string>
+    <string name="zoom_out">Alejar</string>
+</resources>
