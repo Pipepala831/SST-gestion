@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MapRoute</string>
+    <string name="origin_hint">Ubicación de origen</string>
+    <string name="destination_hint">Ubicación de destino</string>
+    <string name="clear_button">Limpiar</string>
+    <string name="search_button">Buscar Ruta</string>
+    <string name="location_not_found">No se pudo encontrar la ubicación</string>
+    <string name="route_not_found">No se pudo trazar la ruta</string>
+</resources>
