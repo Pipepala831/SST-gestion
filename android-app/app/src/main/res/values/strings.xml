@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SST Gestión</string>
+    <string name="home_title">Ejercicio 1 - Mapas</string>
+    <string name="btn_open_map">Abrir Mapa de Bogotá</string>
+    <string name="map_title">Lugares de Interés en Bogotá</string>
+    <string name="category">Categoría</string>
+    <string name="rating">Calificación</string>
+</resources>

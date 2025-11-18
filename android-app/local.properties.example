@@ -1,0 +1,13 @@
+## Este archivo debe ser copiado como local.properties
+## y configurado con tu API Key de Google Maps
+
+# SDK Location (ajusta según tu instalación de Android SDK)
+sdk.dir=/Users/USUARIO/Library/Android/sdk
+
+# Google Maps API Key
+# Obtén tu API Key en: https://console.cloud.google.com/google/maps-apis
+# 1. Crea un proyecto en Google Cloud Console
+# 2. Habilita la API de Maps SDK for Android
+# 3. Crea credenciales (API Key)
+# 4. Restringe la key (opcional pero recomendado)
+MAPS_API_KEY=TU_API_KEY_AQUI
