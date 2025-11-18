@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Monserrate",
+    "description": "Cerro emblemático de Bogotá con iglesia en la cima. Ofrece vistas panorámicas de la ciudad. Altura: 3,152 msnm. Se puede acceder por teleférico, funicular o caminando.",
+    "latitude": 4.605833,
+    "longitude": -74.055833,
+    "category": "Turístico",
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Plaza de Bolívar",
+    "description": "Plaza principal de Bogotá, centro político y cultural. Rodeada por el Capitolio Nacional, la Catedral Primada, el Palacio de Justicia y la Alcaldía Mayor.",
+    "latitude": 4.598056,
+    "longitude": -74.075833,
+    "category": "Histórico",
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "name": "Museo del Oro",
+    "description": "Museo con la colección de orfebrería prehispánica más grande del mundo. Contiene más de 34,000 piezas de oro y 25,000 objetos en cerámica, piedra y textil.",
+    "latitude": 4.601667,
+    "longitude": -74.072222,
+    "category": "Museo",
+    "rating": 4.9
+  },
+  {
+    "id": 4,
+    "name": "Parque Simón Bolívar",
+    "description": "El parque urbano más grande de Bogotá con 113 hectáreas. Ideal para actividades recreativas, conciertos al aire libre y eventos masivos.",
+    "latitude": 4.655556,
+    "longitude": -74.090278,
+    "category": "Parque",
+    "rating": 4.5
+  },
+  {
+    "id": 5,
+    "name": "Usaquén",
+    "description": "Barrio colonial con mercado de pulgas dominical. Conocido por su gastronomía, ambiente bohemio y arquitectura colonial preservada.",
+    "latitude": 4.694722,
+    "longitude": -74.030556,
+    "category": "Barrio",
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "Jardín Botánico José Celestino Mutis",
+    "description": "Jardín botánico con 19.5 hectáreas que alberga ecosistemas andinos, tropicales y de páramo. Más de 18,000 plantas y un importante herbario.",
+    "latitude": 4.669722,
+    "longitude": -74.099167,
+    "category": "Parque",
+    "rating": 4.7
+  },
+  {
+    "id": 7,
+    "name": "Zona Rosa",
+    "description": "Zona de entretenimiento y vida nocturna en el barrio El Chicó. Concentra restaurantes, bares, discotecas y centros comerciales.",
+    "latitude": 4.669167,
+    "longitude": -74.051944,
+    "category": "Entretenimiento",
+    "rating": 4.4
+  },
+  {
+    "id": 8,
+    "name": "Maloka",
+    "description": "Centro interactivo de ciencia y tecnología. Cuenta con salas de exposiciones, planetario y experiencias inmersivas educativas.",
+    "latitude": 4.664722,
+    "longitude": -74.103889,
+    "category": "Museo",
+    "rating": 4.6
+  },
+  {
+    "id": 9,
+    "name": "Museo Botero",
+    "description": "Museo que alberga 123 obras de Fernando Botero y 87 piezas de su colección personal de arte internacional. Entrada gratuita.",
+    "latitude": 4.596944,
+    "longitude": -74.074167,
+    "category": "Museo",
+    "rating": 4.8
+  },
+  {
+    "id": 10,
+    "name": "Parque de la 93",
+    "description": "Parque urbano rodeado de restaurantes y bares. Popular para actividades al aire libre, eventos culturales y gastronomía internacional.",
+    "latitude": 4.674167,
+    "longitude": -74.049444,
+    "category": "Parque",
+    "rating": 4.5
+  },
+  {
+    "id": 11,
+    "name": "Catedral de Sal de Zipaquirá",
+    "description": "Catedral subterránea construida dentro de las minas de sal a 180 metros bajo tierra. Considerada la Primera Maravilla de Colombia.",
+    "latitude": 5.018333,
+    "longitude": -74.0025,
+    "category": "Turístico",
+    "rating": 4.9
+  },
+  {
+    "id": 12,
+    "name": "Casa de Nariño",
+    "description": "Palacio presidencial y sede del gobierno colombiano. Arquitectura republicana con jardines. Visitas guiadas previa reserva.",
+    "latitude": 4.594444,
+    "longitude": -74.076111,
+    "category": "Histórico",
+    "rating": 4.5
+  }
+]
